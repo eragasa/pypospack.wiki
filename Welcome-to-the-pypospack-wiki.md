@@ -1,1 +1,7 @@
 # Welcome to the wiki for pypospack
+
+PYPOSPACK is the Python Potential Optimization Software Package.  At the heart of PYPOSPACK comes several architectural considerations: (1) many computational material science tasks can be automated, but the tasks maybe quite varied and the need to define these tasks into a larger workflow framework allows computational materials scientists to be more productive, (2) optimization software, lattice dynamics calculations, molecular dynamics simulations, and density functional theory calculations are already quite developed and it is more efficient to write interfaces between different pieces of software than to redevelop it yourself, and (3) by automating tasks it is possible to solve problems using massive parallelization of tasks.
+
+At the current stage, the software base is currently under development and underlying implementations may change.  Partial implementations to LAMMPS, VASP, PhonTS, GULP, and DAKOTA are implemented.  The code is written in Python3 and based on the popular Anaconda distribution by Continuum Analytics.  Modules which aren't well supported are not included in pypospack.  Additionally, unlike many workflow solutions, PYPOSPACK is designed for individual researchers to use, and full benefit of the implementation can be achieved within a shell account.
+
+Some documentation for pypospack is contained here.  More in-depth documentation is being prepared, but until then pypospack.
